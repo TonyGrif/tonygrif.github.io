@@ -1,6 +1,6 @@
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # Currently available options are "default", "air"
+site_theme               : "default"
 title                    : "Tony Griffin / Portfolio Site"
 title_separator          : "-"
 name                     : &name "Tony Griffin"
@@ -17,7 +17,7 @@ author:
   avatar           : "personal.jpg"
   name             : "Tony Griffin"
   pronouns         : "He/Him"
-  bio              : "Graduate Student in Data Science"
+  bio              : "PhD Candidate in Electrical and Computer Engineering"
   location         : "Norfolk, Virginia"
   university       : "Old Dominion University"
   uri              : # URL

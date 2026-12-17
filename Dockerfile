@@ -7,7 +7,6 @@ RUN apt-get update && apt-get install -y \
     nodejs \
     && rm -rf /var/lib/apt/lists/*
 
-
 # Create a non-root user with UID 1000
 RUN groupadd -g 1000 vscode && \
     useradd -m -u 1000 -g vscode vscode
@@ -23,8 +22,6 @@ USER vscode
 
 # Copy Gemfile and lockfile into the container so the image installs the locked gem versions
 COPY --chown=vscode:vscode Gemfile Gemfile.lock ./
-
-
 
 # Install bundler and dependencies
 RUN gem install connection_pool:2.5.0
