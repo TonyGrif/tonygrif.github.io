@@ -21,8 +21,8 @@ RUN chown -R vscode:vscode /usr/src/app
 # Switch to the non-root user
 USER vscode
 
-# Copy Gemfile into the container (necessary for `bundle install`)
-COPY Gemfile ./
+# Copy Gemfile and lockfile into the container so the image installs the locked gem versions
+COPY --chown=vscode:vscode Gemfile Gemfile.lock ./
 
 
 
