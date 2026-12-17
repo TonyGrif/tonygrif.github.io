@@ -17,6 +17,8 @@ and computational simulations, while working on impactful projects in data scien
 <!-- TODO: put my own research passions into own page -->
 <!-- TODO: make reference to being part of Qianqian research group -->
 
+I am a part of Dr. Qianqian Su's research group. You can read more about us [here](https://xpsqq.github.io/qianqiansu/).
+
 ## News
 
 {% assign news = site.data.news | sort: "date" | reverse %}
