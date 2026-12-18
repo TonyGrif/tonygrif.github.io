@@ -83,6 +83,7 @@ publication_category:
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
+footer                   : false # true shows the site footer (links, credits, MathJax/Plotly/Mermaid scripts)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
@@ -149,6 +150,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - NOTES.md
   - tmp
   - vendor
 keep_files:
